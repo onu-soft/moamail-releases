@@ -1,11 +1,15 @@
 {
-  "version": "0.1.1",
-  "notes": "\n- 🐾 첫 판 — 여러 메일 계정을 한곳에 모아 봐요(구글·네이버·다음·회사 메일)\n- 목록에서 메일 첫머리를 미리 보고, 「AI」 단추로 요약해요(맥·아이폰 기기 안에서만)\n- 맥에서 아이폰으로 계정을 QR 로 옮겨요(Touch ID 로 확인)\n- 앱이 스스로 새 판을 알려 주고 업데이트해요",
-  "pub_date": "2026-11-14T13:44:31Z",
+  "version": "0.1.5",
+  "notes": "\n- 📋 메일 규칙 — 「이런 메일은 늘 …」 받은편지함으로 · 보관 · 읽음 · 별표 · 편지함으로, 「지금 적용」 은 몇 통 바뀌는지 먼저 보여 줘요\n- 📭 편지함마다 「모두 읽음」 — 목록 위 칩 · 폴더 ⋯ · 맥 오른쪽 클릭, 「실행 취소」 도 돼요\n- ⚙️ 설정 화면을 새로 꾸몄어요 — 폰은 눌러 들어가고, 맥은 왼쪽 분류 · 오른쪽 내용\n- 👈 아이폰에서 왼쪽 가장자리를 밀면 목록으로, 돌아오면 마지막에 본 메일에 맞춰요\n- 📖 메일 보는 화면 정리 — 받는 사람은 접어 두고, 추적 · 그림 안내는 한 줄로\n- 🐞 아이폰 이전 · 다음 단추를 두 번 눌러야 넘어가던 것, 맥 목록에서 AI 단추가 가려지던 것",
+  "pub_date": "2026-12-14T13:50:36Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWY5S3ZHMjY2WDdIRXc2NCtSeVlmNmJEWms1VnFCZ2VScjA2M1dtQ0lTb0QyNFFwbFZsTHBYR29TMUVBWm5vT25YaGxGTWhWd3UwemtMc2o2K3FhY3BjWW1zYmdyZkE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0NjYzODQyCWZpbGU666qo7JWE66mU7J28LmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuMQpKVjZvWW9BaUVyT0phajVWZXVIa3dqVE5yVFJXZ2FPa2ZZcHVRZjZCdFRtdXg0K1hYbW1DbkpXb1NRSFVMU2QvYUJCQko1M3hqTjBCTkc1RXprVFdCdz09Cg==",
-      "url": "https://github.com/onu-soft/moamail-releases/releases/download/v0.1.1/moamail_0.1.1_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWY5S3ZHMjY2WDVCNVcxVmVuNkw5N0lud2VndnVkUFR6VUw4MFNSM3ZrT1Q5S0pNQ0lRYTNKcUZBSE95TGloSFZmRXl0K0ZmR0ttNU1mYllELzVhdGxpUXBsYy9BOXd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjU1NTk3CWZpbGU666qo7JWE66mU7J28LmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNQpNNTkrMmZSeDF0dFU4akJsUzArbmR2TklKRDd0QWdEMU9ZQndUd21nU2R1ZFp1ZjFtUlpLdGpTUDFqb2ZVMWdpbmREc0hUVzlxZ05YV3VoclQxNEREQT09Cg==",
+      "url": "https://github.com/onu-soft/moamail-releases/releases/download/v0.1.5/moamail_0.1.5_aarch64.app.tar.gz"
+    },
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWY5S3ZHMjY2WDhxSzN4aDEwa0FLUzlhc0RpUCtOM1lpSWN1UFF0dFptckFEd3BVTFd5ZEhrVWFGMkprMTBLa045WUtoT3RjUHV1elBWYWZrMDh5UVErRWdxY0xZdVEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjU2MjM1CWZpbGU666qo7JWE66mU7J28XzAuMS41X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuNQpvajVsa1JJSEJJSk5FRjJMYk9wVUdid1RCVmFLUUl5Y0RBYjBwRWZkZXVXSWgrZjRXK1pyZEpndGVDd2dyZG1VaWxuOGt5Q2R1WExpdmc0cjlmUUdEUT09Cg==",
+      "url": "https://github.com/onu-soft/moamail-releases/releases/download/v0.1.5/moamail_0.1.5_x64-setup.exe"
     }
   }
 }
